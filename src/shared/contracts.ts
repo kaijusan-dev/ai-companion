@@ -8,7 +8,7 @@ export const IncomingMessageSchema = z.object({
 
 export const OutgoingReplySchema = z.object({
     text: z.string().min(1),
-    emotion: z.literal(['neutral', 'happy', 'angry', 'sarcastic'])
+    emotion: z.literal(['neutral', 'happy', 'angry', 'sarcastic', 'caring'])
 })
 
 export type IncomingMessage = z.infer<typeof IncomingMessageSchema>;
